@@ -1,0 +1,9 @@
+\begin{thebibliography}{1}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Bouchard and Chauhan(2025)}]{bouchard2025uncertainty}
+Dylan Bouchard and Mohit~Singh Chauhan. 2025.
+\newblock \href {https://openreview.net/forum?id=WOFspd4lq5} {Uncertainty quantification for language models: A suite of black-box, white-box, {LLM} judge, and ensemble scorers}.
+\newblock \emph{Transactions on Machine Learning Research}.
+
+\end{thebibliography}

@@ -1,0 +1,106 @@
+\documentclass[11pt]{article}
+
+% Change "review" to "final" to generate the final (sometimes called camera-ready) version.
+% Change to "preprint" to generate a non-anonymous version with page numbers.
+\usepackage[]{acl}
+\usepackage{algorithm}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage[table]{xcolor}
+\usepackage{listings}
+\usepackage{float}
+\usepackage{amsmath}
+% Standard package includes
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage{orcidlink}
+\usepackage[table]{xcolor}   % provides \cellcolor
+\usepackage{graphicx}        % provides \resizebox (fit-to-width)
+\usepackage{textcomp}        % provides \textpm
+\usepackage{booktabs}
+\definecolor{heat}{HTML}{2A78D6}
+\usepackage[most]{tcolorbox}
+
+% For proper rendering and hyphenation of words containing Latin characters (including in bib files)
+\usepackage[T1]{fontenc}
+
+% This assumes your files are encoded as UTF8
+\usepackage[utf8]{inputenc}
+\usepackage{multirow}
+% This is not strictly necessary, and may be commented out,
+% but it will improve the layout of the manuscript,
+% and will typically save some space.
+\usepackage{microtype}
+
+
+\usepackage{inconsolata}
+
+
+\usepackage{graphicx}
+
+
+\title{Muddying the Waters: How LLM Watermarking Affects Uncertainty Quantification}
+
+
+\author{Mohit Singh Chauhan\thanks{Correspondence to \texttt{mohitcek@gmail.com}} \orcidlink{0000-0002-7817-0427} \qquad  Dylan Bouchard  \orcidlink{0009-0004-9233-2324}}
+
+\begin{document}
+
+
+\maketitle
+
+
+\input{sections/abstract}
+
+
+\section{Introduction}
+\input{sections/introduction}
+
+
+\section{Related Work}
+\input{sections/related_work}
+
+\section{Methods}
+\label{sec:methods}
+\input{sections/methods}
+
+\section{Experiments}
+\input{sections/experiments}
+
+
+\section{Discussion and Conclusions}
+\label{sec:discussion}
+\input{sections/discussion}
+
+% % \section{Conclusion}
+% % \input{sections/conclusions}
+
+% \section*{Limitations}
+% \input{sections/limitations}
+
+% \section*{Ethical Considerations}
+% \input{sections/ethical}
+
+% % \section*{LLM Usage Disclosure}
+% % \input{sections/llm_usage}
+
+
+\bibliography{refs.bib}
+
+
+% \appendix
+
+
+% \input{sections/appendix}
+
+
+
+
+
+\end{document}
