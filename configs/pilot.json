@@ -1,0 +1,23 @@
+{
+  "run_name": "pilot",
+  "output_dir": "results",
+  "seed": 0,
+  "concurrency": 8,
+  "n_instances": 20,
+  "n_samples": 5,
+  "verbalized_confidence": true,
+  "save_reasoning": false,
+  "model_defaults": {"temperature": 0.7, "max_tokens": 16000, "no_think": true, "logprobs": 1},
+  "models": [
+    {"name": "Qwen/Qwen3.5-9B", "label": "qwen3.5-9b"},
+    {"name": "zai-org/GLM-5.3-Flash", "label": "glm-5.3-flash"}
+  ],
+  "games": [
+    {"game": "matrix",       "sweep": {"difficulty": [1, 3, 5]}},
+    {"game": "blotto",       "sweep": {"difficulty": [1, 3, 5]}},
+    {"game": "first_price",  "sweep": {"difficulty": [1, 3, 5]}},
+    {"game": "second_price", "difficulty": 3},
+    {"game": "cournot",      "sweep": {"difficulty": [1, 2, 4]}},
+    {"game": "stackelberg",  "sweep": {"difficulty": [1, 2, 4]}}
+  ]
+}

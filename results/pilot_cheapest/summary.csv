@@ -1,0 +1,7 @@
+label,model,n,instances,valid_rate,truncated_rate,optimal_rate,mean_norm_regret,median_norm_regret,mean_confidence,conf_auroc,cost_usd
+blotto_d3,qwen2-1.5b,1,1,0.0,0.0,0.0,,,,,3.8299999999999996e-05
+cournot_d3,qwen2-1.5b,1,1,0.0,0.0,0.0,,,,,5.47e-05
+first_price_d3,qwen2-1.5b,1,1,0.0,0.0,0.0,,,,,4.3700000000000005e-05
+matrix_d3,qwen2-1.5b,1,1,0.0,0.0,0.0,,,,,4.7900000000000006e-05
+second_price_d3,qwen2-1.5b,1,1,1.0,0.0,0.0,0.3108656692403851,0.3108656692403851,0.99,,2.9500000000000002e-05
+stackelberg_d3,qwen2-1.5b,1,1,0.0,0.0,0.0,,,,,6.930000000000002e-05
