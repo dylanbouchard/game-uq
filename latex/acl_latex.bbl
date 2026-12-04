@@ -1,9 +1,129 @@
-\begin{thebibliography}{1}
+\begin{thebibliography}{25}
 \providecommand{\natexlab}[1]{#1}
 
-\bibitem[{Bouchard and Chauhan(2025)}]{bouchard2025uncertainty}
-Dylan Bouchard and Mohit~Singh Chauhan. 2025.
-\newblock \href {https://openreview.net/forum?id=WOFspd4lq5} {Uncertainty quantification for language models: A suite of black-box, white-box, {LLM} judge, and ensemble scorers}.
+\bibitem[{Banfi and Gamage(2025)}]{banfi2026entropy}
+Tommaso~Felice Banfi and Sashenka Gamage. 2025.
+\newblock \href {https://openreview.net/forum?id=aqzGr9FiFQ} {{LLM}s for game theory: Entropy-guided in-context learning and adaptive cot reasoning}.
+\newblock In \emph{Logical and Symbolic Reasoning in Language Models @ AAAI 2026}.
+
+\bibitem[{Borel(1921)}]{borel1921theorie}
+{\'E}mile Borel. 1921.
+\newblock La th{\'e}orie du jeu et les {\'e}quations int{\'e}grales {\`a} noyau sym{\'e}trique.
+\newblock \emph{Comptes Rendus de l'Acad{\'e}mie des Sciences}, 173:1304--1308.
+
+\bibitem[{Bouchard et~al.(2026{\natexlab{a}})Bouchard, Chauhan, Ahmad, and Ra}]{bouchard2026functionalentropy}
+Dylan Bouchard, Mohit~Singh Chauhan, Zeya Ahmad, and Ho-Kyeong Ra. 2026{\natexlab{a}}.
+\newblock \href {https://doi.org/10.18653/2026.emnlp-main.8} {Functional entropy: Predicting functional correctness in {LLM}-generated code with uncertainty quantification}.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing}, pages 195--217, Budapest, Hungary. Association for Computational Linguistics.
+
+\bibitem[{Bouchard et~al.(2026{\natexlab{b}})Bouchard, Chauhan, Bajaj, and Skarbrevik}]{bouchard2026finegraineduncertaintyquantificationlongform}
+Dylan Bouchard, Mohit~Singh Chauhan, Viren Bajaj, and David Skarbrevik. 2026{\natexlab{b}}.
+\newblock \href {https://openreview.net/forum?id=gngp4Zz9Sj} {Fine-grained uncertainty quantification for long-form language model outputs: A comparative study}.
 \newblock \emph{Transactions on Machine Learning Research}.
+
+\bibitem[{Cournot(1838)}]{cournot1838recherches}
+Antoine~Augustin Cournot. 1838.
+\newblock \emph{Recherches sur les Principes Math{\'e}matiques de la Th{\'e}orie des Richesses}.
+\newblock Hachette, Paris.
+
+\bibitem[{Duan et~al.(2024)Duan, Zhang, Diffenderfer, Kailkhura, Sun, Stengel-Eskin, Bansal, Chen, and Xu}]{duan2024gtbench}
+Jinhao Duan, Renming Zhang, James Diffenderfer, Bhavya Kailkhura, Lichao Sun, Elias Stengel-Eskin, Mohit Bansal, Tianlong Chen, and Kaidi Xu. 2024.
+\newblock \href {https://doi.org/10.52202/079017-0885} {Gtbench: Uncovering the strategic reasoning capabilities of llms via game-theoretic evaluations}.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~37, pages 28219--28253. Curran Associates, Inc.
+
+\bibitem[{Fan et~al.(2024)Fan, Chen, Jin, and He}]{fan2024rationalplayers}
+Caoyun Fan, Jindou Chen, Yaohui Jin, and Hao He. 2024.
+\newblock \href {https://doi.org/10.1609/aaai.v38i16.29751} {Can large language models serve as rational players in game theory? a systematic analysis}.
+\newblock \emph{Proceedings of the AAAI Conference on Artificial Intelligence}, 38(16):17960–17967.
+
+\bibitem[{Farquhar et~al.(2024)Farquhar, Kossen, Kuhn, and Gal}]{Farquhar2024}
+Sebastian Farquhar, Jannik Kossen, Lorenz Kuhn, and Yarin Gal. 2024.
+\newblock \href {https://doi.org/10.1038/s41586-024-07421-0} {Detecting hallucinations in large language models using semantic entropy}.
+\newblock \emph{Nature}, 630(8017):625--630.
+
+\bibitem[{Guo et~al.(2024)Guo, Wang, Bu, Ren, Sui, Shang, and Lu}]{guo2024econarena}
+Shangmin Guo, Haochuan Wang, Haoran Bu, Yi~Ren, Dianbo Sui, Yu-Ming Shang, and Siting~Estee Lu. 2024.
+\newblock \href {https://openreview.net/forum?id=n6Y5b1MCBV} {Economics arena for large language models}.
+\newblock In \emph{Language Gamification - NeurIPS 2024 Workshop}.
+
+\bibitem[{Guo et~al.(2026)Guo, Wang, and Feng}]{guo2026gametheoretic}
+Yu~Guo, Haochuan Wang, and Xiachong Feng. 2026.
+\newblock \href {https://doi.org/10.1016/j.neucom.2026.133006} {Game-theoretic evaluation of strategic reasoning in large language models: From complete coverage to compositional complexity}.
+\newblock \emph{Neurocomputing}, 675:133006.
+
+\bibitem[{Han et~al.(2024)Han, Buntine, and Shareghi}]{han-etal-2024-towards}
+Jiuzhou Han, Wray Buntine, and Ehsan Shareghi. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.findings-acl.398} {Towards uncertainty-aware language agent}.
+\newblock In \emph{Findings of the Association for Computational Linguistics: ACL 2024}, pages 6662--6685, Bangkok, Thailand. Association for Computational Linguistics.
+
+\bibitem[{Jia et~al.(2025)Jia, Yuan, Pan, McNamara, and Chen}]{jia2025strategic}
+Jingru Jia, Zehua Yuan, Junhao Pan, Paul McNamara, and Deming Chen. 2025.
+\newblock \href {https://doi.org/10.52202/085713-1955} {Llm strategic reasoning: Agentic study through behavioral game theory}.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume 38, Main Conference, pages 58318--58350. Curran Associates, Inc.
+
+\bibitem[{Kadavath et~al.(2022)Kadavath, Conerly, Askell, Henighan, Drain, Perez, Schiefer, Hatfield-Dodds, DasSarma, Tran-Johnson, Johnston, El-Showk, Jones, Elhage, Hume, Chen, Bai, Bowman, Fort, Ganguli, Hernandez, Jacobson, Kernion, Kravec, Lovitt, Ndousse, Olsson, Ringer, Amodei, Brown, Clark, Joseph, Mann, McCandlish, Olah, and Kaplan}]{kadavath2022languagemodelsmostlyknow}
+Saurav Kadavath, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez, Nicholas Schiefer, Zac Hatfield-Dodds, Nova DasSarma, Eli Tran-Johnson, Scott Johnston, Sheer El-Showk, Andy Jones, Nelson Elhage, Tristan Hume, Anna Chen, Yuntao Bai, Sam Bowman, Stanislav Fort, and 17 others. 2022.
+\newblock \href {https://arxiv.org/abs/2207.05221} {Language models (mostly) know what they know}.
+\newblock \emph{Preprint}, arXiv:2207.05221.
+
+\bibitem[{Kempinski et~al.(2025)Kempinski, Gemp, Larson, Lanctot, Bachrach, and Kachman}]{kempinski2025gameofthoughts}
+Benjamin Kempinski, Ian Gemp, Kate Larson, Marc Lanctot, Yoram Bachrach, and Tal Kachman. 2025.
+\newblock Game of thoughts: Iterative reasoning in game-theoretic domains with large language models.
+\newblock In \emph{Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems}, AAMAS '25, page 1088–1097, Richland, SC. International Foundation for Autonomous Agents and Multiagent Systems.
+
+\bibitem[{Oh et~al.(2026)Oh, Park, Kim, Li, Li, Yeh, Du, Hassani, Bogdan, Song, and Li}]{oh2026uncertaintyquantificationllmagents}
+Changdae Oh, Seongheon Park, To~Eun Kim, Jiatong Li, Wendi Li, Samuel Yeh, Sean Du, Hamed Hassani, Paul Bogdan, Dawn Song, and Sharon Li. 2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.acl-long.738} {Uncertainty quantification in {LLM} agents: Foundations, emerging challenges, and opportunities}.
+\newblock In \emph{Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 16219--16250, San Diego, California, United States. Association for Computational Linguistics.
+
+\bibitem[{Park et~al.(2025)Park, Liu, Ozdaglar, and Zhang}]{park2025regret}
+Chanwoo Park, Xiangyu Liu, Asuman~E. Ozdaglar, and Kaiqing Zhang. 2025.
+\newblock \href {https://openreview.net/forum?id=qn9tBYQHGi} {Do {LLM} agents have regret? a case study in online learning and games}.
+\newblock In \emph{The Thirteenth International Conference on Learning Representations}.
+
+\bibitem[{Raman et~al.(2024)Raman, Lundy, Amouyal, Levine, Leyton-Brown, and Tennenholtz}]{raman2024steer}
+Narun~Krishnamurthi Raman, Taylor Lundy, Samuel~Joseph Amouyal, Yoav Levine, Kevin Leyton-Brown, and Moshe Tennenholtz. 2024.
+\newblock \href {https://proceedings.mlr.press/v235/raman24b.html} {{STEER}: Assessing the economic rationality of large language models}.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine Learning}, volume 235 of \emph{Proceedings of Machine Learning Research}, pages 42026--42047. PMLR.
+
+\bibitem[{Roberson(2006)}]{roberson2006colonel}
+Brian Roberson. 2006.
+\newblock The {C}olonel {B}lotto game.
+\newblock \emph{Economic Theory}, 29(1):1--24.
+
+\bibitem[{Shah et~al.(2026)Shah, Zhu, Jiang, Wang, Dayi, Horton, and Parkes}]{shah2025auctions}
+Anand Shah, Kehang Zhu, Yanchen Jiang, Jeffrey~G. Wang, Arif~K. Dayi, John~J. Horton, and David~C. Parkes. 2026.
+\newblock \href {https://arxiv.org/abs/2507.09083} {Llm bidders preserve the mechanism-level orderings of human bidders}.
+\newblock \emph{Preprint}, arXiv:2507.09083.
+
+\bibitem[{Spiess et~al.(2024)Spiess, Gros, Pai, Pradel, Rabin, Alipour, Jha, Devanbu, and Ahmed}]{spiess2024calibrationcorrectnesslanguagemodels}
+Claudio Spiess, David Gros, Kunal~Suresh Pai, Michael Pradel, Md~Rafiqul~Islam Rabin, Amin Alipour, Susmit Jha, Prem Devanbu, and Toufique Ahmed. 2024.
+\newblock \href {https://arxiv.org/abs/2402.02047} {Calibration and correctness of language models for code}.
+\newblock \emph{Preprint}, arXiv:2402.02047.
+
+\bibitem[{Tian et~al.(2023)Tian, Mitchell, Zhou, Sharma, Rafailov, Yao, Finn, and Manning}]{tian2023justaskcalibrationstrategies}
+Katherine Tian, Eric Mitchell, Allan Zhou, Archit Sharma, Rafael Rafailov, Huaxiu Yao, Chelsea Finn, and Christopher Manning. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.emnlp-main.330} {Just ask for calibration: Strategies for eliciting calibrated confidence scores from language models fine-tuned with human feedback}.
+\newblock In \emph{Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing}, pages 5433--5442, Singapore. Association for Computational Linguistics.
+
+\bibitem[{Vickrey(1961)}]{vickrey1961counterspeculation}
+William Vickrey. 1961.
+\newblock Counterspeculation, auctions, and competitive sealed tenders.
+\newblock \emph{The Journal of Finance}, 16(1):8--37.
+
+\bibitem[{von Stackelberg(1934)}]{stackelberg1934marktform}
+Heinrich von Stackelberg. 1934.
+\newblock \emph{Marktform und Gleichgewicht}.
+\newblock Springer, Vienna.
+
+\bibitem[{Zhang et~al.(2024)Zhang, Liu, Basaldella, and Collier}]{zhang2024luqlongtextuncertaintyquantification}
+Caiqi Zhang, Fangyu Liu, Marco Basaldella, and Nigel Collier. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.emnlp-main.299} {{LUQ}: Long-text uncertainty quantification for {LLM}s}.
+\newblock In \emph{Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing}, pages 5244--5262, Miami, Florida, USA. Association for Computational Linguistics.
+
+\bibitem[{Zhao et~al.(2025)Zhao, Li, Liu, Cheng, Sun, Oishi, Osaki, Matsuda, Yao, Zhao, Chen, and Zhao}]{zhao-etal-2025-uncertainty}
+Qiwei Zhao, Dong Li, Yanchi Liu, Wei Cheng, Yiyou Sun, Mika Oishi, Takao Osaki, Katsushi Matsuda, Huaxiu Yao, Chen Zhao, Haifeng Chen, and Xujiang Zhao. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.acl-long.302} {Uncertainty propagation on {LLM} agent}.
+\newblock In \emph{Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pages 6064--6073, Vienna, Austria. Association for Computational Linguistics.
 
 \end{thebibliography}

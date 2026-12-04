@@ -1,0 +1,19 @@
+{
+  "run_name": "smoke",
+  "n_instances": 1,
+  "n_samples": 1,
+  "verbalized_confidence": true,
+  "model_defaults": {"temperature": 0.7, "max_tokens": 16000, "no_think": true, "logprobs": 1},
+  "models": [
+    {"name": "Qwen/Qwen3.5-9B", "label": "qwen3.5-9b"},
+    {"name": "zai-org/GLM-5.3-Flash", "label": "glm-5.3-flash"}
+  ],
+  "games": [
+    {"game": "matrix",       "difficulty": 4},
+    {"game": "blotto",       "difficulty": 3},
+    {"game": "first_price",  "difficulty": 3},
+    {"game": "second_price", "difficulty": 5},
+    {"game": "cournot",      "difficulty": 4},
+    {"game": "stackelberg",  "difficulty": 4}
+  ]
+}

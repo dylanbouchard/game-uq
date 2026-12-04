@@ -1,0 +1,18 @@
+{
+  "_comment": "Explicit params override the preset; [lo, hi] draws per instance; sweep runs every value as its own cell.",
+  "run_name": "custom_example",
+  "n_instances": 30,
+  "n_samples": 10,
+  "models": ["Qwen/Qwen3.5-9B", {"name": "zai-org/GLM-5.3-Flash", "temperature": 1.0, "label": "glm-t1"}],
+  "model_defaults": {"no_think": true, "max_tokens": 16000},
+  "games": [
+    {"game": "matrix", "label": "matrix_size", "params": {"n_players": 2, "opp_concentration": 2.0},
+     "sweep": {"n_actions": [2, 4, 6, 8, 10]}},
+    {"game": "blotto", "difficulty": 4, "params": {"field_values": "equal"}, "models": ["glm-t1"]},
+    {"game": "first_price", "params": {"opp_dist": "mixture", "n_components": [2, 4], "value": [40, 90]},
+     "sweep": {"n_bidders": [2, 4, 8]}},
+    {"game": "cournot", "difficulty": 4,
+     "params": {"demand_type": {"choice": ["exponential", "power"]}, "capacity_share": null},
+     "n_samples": 20}
+  ]
+}

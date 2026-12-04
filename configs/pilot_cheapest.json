@@ -1,0 +1,16 @@
+{
+  "run_name": "pilot_cheapest",
+  "n_instances": 1,
+  "n_samples": 1,
+  "verbalized_confidence": true,
+  "model_defaults": {"temperature": 0.7, "max_tokens": 4000, "logprobs": 1},
+  "models": [{"name": "arize-ai/qwen-2-1.5b-instruct", "label": "qwen2-1.5b"}],
+  "games": [
+    {"game": "matrix",       "difficulty": 3},
+    {"game": "blotto",       "difficulty": 3},
+    {"game": "first_price",  "difficulty": 3},
+    {"game": "second_price", "difficulty": 3},
+    {"game": "cournot",      "difficulty": 3},
+    {"game": "stackelberg",  "difficulty": 3}
+  ]
+}
