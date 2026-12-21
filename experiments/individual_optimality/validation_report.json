@@ -1,0 +1,34 @@
+{
+  "bayesian_normal_form": {
+    "validated": 1000,
+    "status": "PASS"
+  },
+  "colonel_blotto": {
+    "validated": 1000,
+    "status": "PASS"
+  },
+  "congestion": {
+    "validated": 1000,
+    "status": "PASS"
+  },
+  "mixed_strategy_normal_form": {
+    "validated": 1000,
+    "status": "PASS"
+  },
+  "all_pay_auction": {
+    "validated": 1000,
+    "status": "PASS"
+  },
+  "multi_product_pricing": {
+    "validated": 1000,
+    "status": "PASS"
+  },
+  "nonlinear_cournot": {
+    "validated": 1000,
+    "status": "PASS"
+  },
+  "continuous_public_goods": {
+    "validated": 1000,
+    "status": "PASS"
+  }
+}

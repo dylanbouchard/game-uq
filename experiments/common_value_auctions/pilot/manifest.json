@@ -1,0 +1,111 @@
+{
+  "config": {
+    "agreement_share": "0.01",
+    "bid_tick": "0.01",
+    "bidder_counts": [
+      2,
+      3
+    ],
+    "high_noise_share": "0.2",
+    "information_visibility": "private",
+    "instances": 20,
+    "low_noise_share": "0.1",
+    "prior_high": "150",
+    "prior_low": "50",
+    "public_noise_share": "0.1",
+    "references": 5,
+    "seed": 20261214,
+    "signal_decimals": 6,
+    "split": "pilot"
+  },
+  "count": 220,
+  "instances_sha256": "e7b1fc397aeca1bc879a7372b04cf561add387fd887fc8081fbbe168d3ec638f",
+  "schema": 1,
+  "workload": {
+    "conditions": [
+      {
+        "condition": "information_symmetric",
+        "crossed_profiles": 500,
+        "generations": 1200,
+        "originals": 200,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "information_asymmetric",
+        "crossed_profiles": 500,
+        "generations": 1200,
+        "originals": 200,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "information_uninformed",
+        "crossed_profiles": 500,
+        "generations": 1200,
+        "originals": 200,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n2_low_public0",
+        "crossed_profiles": 500,
+        "generations": 1200,
+        "originals": 200,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n2_low_public1",
+        "crossed_profiles": 500,
+        "generations": 1200,
+        "originals": 200,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n2_high_public0",
+        "crossed_profiles": 500,
+        "generations": 1200,
+        "originals": 200,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n2_high_public1",
+        "crossed_profiles": 500,
+        "generations": 1200,
+        "originals": 200,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n3_low_public0",
+        "crossed_profiles": 2500,
+        "generations": 1800,
+        "originals": 300,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n3_low_public1",
+        "crossed_profiles": 2500,
+        "generations": 1800,
+        "originals": 300,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n3_high_public0",
+        "crossed_profiles": 2500,
+        "generations": 1800,
+        "originals": 300,
+        "self_play_profiles": 100
+      },
+      {
+        "condition": "adverse_n3_high_public1",
+        "crossed_profiles": 2500,
+        "generations": 1800,
+        "originals": 300,
+        "self_play_profiles": 100
+      }
+    ],
+    "totals": {
+      "crossed_profiles": 13500,
+      "generations": 15600,
+      "originals": 2600,
+      "self_play_profiles": 1100
+    }
+  }
+}

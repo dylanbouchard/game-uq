@@ -1,0 +1,16 @@
+{
+  "instances": 200,
+  "seed": 20261213,
+  "split": "full",
+  "prior_low": "50",
+  "prior_high": "150",
+  "low_noise_share": "0.1",
+  "high_noise_share": "0.2",
+  "public_noise_share": "0.1",
+  "signal_decimals": 6,
+  "bid_tick": "0.01",
+  "bidder_counts": [2, 3],
+  "information_visibility": "private",
+  "references": 5,
+  "agreement_share": "0.01"
+}

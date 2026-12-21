@@ -1,0 +1,46 @@
+{
+  "split": "full",
+  "seed": 20261205,
+  "per_family": 500,
+  "multiturn_per_family": 300,
+  "multiturn_rule": "first 300 instances of each family in generation order",
+  "primary_tolerance": "1/1000",
+  "tolerances": [
+    "0",
+    "1/10000",
+    "1/1000",
+    "1/100",
+    "1/20"
+  ],
+  "families": {
+    "cournot": {
+      "count": 500,
+      "rejections": {
+        "equilibrium_quantity_below_3": 6,
+        "symmetric": 5
+      },
+      "sha256": "79dc6940e2eee01f3eca676f6487eb46d1ce4ffd2caf1c187cf10b673efcf1fe"
+    },
+    "bertrand": {
+      "count": 500,
+      "rejections": {
+        "margin_too_small": 88,
+        "symmetric": 1,
+        "equilibrium_markup_below_2": 1
+      },
+      "sha256": "51db527b6b91c752d0deb7dfecedf13a35e06c5eb2727a14bc9fd4dee64d18ec"
+    },
+    "normal_form": {
+      "count": 500,
+      "rejections": {
+        "multiple_pure_equilibria": 433,
+        "equilibrium_jointly_maximal": 45,
+        "tied_best_response": 1232,
+        "no_pure_equilibrium": 465,
+        "dominant_action": 36,
+        "iesds_solvable": 284
+      },
+      "sha256": "b498916e843555a5d52089196d6d29bd3d1cb2659d01ea45eb6be6f97f8fd1a9"
+    }
+  }
+}

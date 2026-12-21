@@ -1,0 +1,50 @@
+{
+  "bayesian_normal_form": {
+    "count": 1000,
+    "rejected_candidates": 3,
+    "seed": 20261203,
+    "sha256": "ae805e7d6e82744b7cbaf1fc6bce0f01c9c0b09a0ebde77931613a8f4295909c"
+  },
+  "colonel_blotto": {
+    "count": 1000,
+    "rejected_candidates": 762,
+    "seed": 20261204,
+    "sha256": "3d69f6b58a8b442614862b5a2dbe5876fb3eeba36a6ea395ff043a67c1ff4be7"
+  },
+  "congestion": {
+    "count": 1000,
+    "rejected_candidates": 25,
+    "seed": 20261205,
+    "sha256": "96a9216d57aa640004627ae35dc21d8c70c9e31b587d3fc8c098aa747c503654"
+  },
+  "mixed_strategy_normal_form": {
+    "count": 1000,
+    "rejected_candidates": 4,
+    "seed": 20261206,
+    "sha256": "6874fdd86368cb300b922f1531e4cceb5287247f4a341ead7233f4a1c4009217"
+  },
+  "all_pay_auction": {
+    "count": 1000,
+    "rejected_candidates": 68,
+    "seed": 20261207,
+    "sha256": "7cd7ed290af3e766d3480ec2274af1cca831d773b1d54a9157814e356a5c2d83"
+  },
+  "multi_product_pricing": {
+    "count": 1000,
+    "rejected_candidates": 0,
+    "seed": 20261208,
+    "sha256": "adcc2ab578488c262ee2d1a2f1de8cab2c2f1221a3176b3c13010011b452b0e6"
+  },
+  "nonlinear_cournot": {
+    "count": 1000,
+    "rejected_candidates": 33,
+    "seed": 20261209,
+    "sha256": "405cb6182e72f1554c7cb009c972012136e33c2358bac154606c5da19bf299df"
+  },
+  "continuous_public_goods": {
+    "count": 1000,
+    "rejected_candidates": 342,
+    "seed": 20261210,
+    "sha256": "1b24840404ca8f180bee07bf34c6009e41e0489e3dd3190d5f78d63012051fb2"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "split": "pilot",
+  "seed": 20261204,
+  "per_family": 100,
+  "primary_tolerance": "1/1000",
+  "tolerances": [
+    "0",
+    "1/10000",
+    "1/1000",
+    "1/100",
+    "1/20"
+  ],
+  "families": {
+    "cournot": {
+      "count": 100,
+      "rejections": {
+        "equilibrium_quantity_below_3": 4
+      },
+      "sha256": "f07803d19c047d0924e432917c149714a527b24d3372dc639bd11cd11492c809"
+    },
+    "bertrand": {
+      "count": 100,
+      "rejections": {
+        "margin_too_small": 17
+      },
+      "sha256": "baa9307c101fbac3d60f7051236cf6ffddf52088de5e0cd847cf2378ac3961db"
+    },
+    "normal_form": {
+      "count": 100,
+      "rejections": {
+        "tied_best_response": 272,
+        "no_pure_equilibrium": 107,
+        "dominant_action": 16,
+        "multiple_pure_equilibria": 95,
+        "equilibrium_jointly_maximal": 8,
+        "iesds_solvable": 62
+      },
+      "sha256": "cb3a74c28b716eea818b3e3fc1965e5c3e38ee06d4f05b007bddfab825d74620"
+    }
+  }
+}
